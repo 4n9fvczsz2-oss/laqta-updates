@@ -1,7 +1,7 @@
 {
- "version": "1.3.0",
- "file": "Laqta-1.3.0.exe",
- "size": 8416768,
- "sha256": "1a1765582546b129065247d56b4c6f763fb6d8abbb6e2d7397cc92e49040208c",
- "notes": "إعدادات مرتبة من جديد، وزر إعدادات واضح، وحذف تلقائي للصور"
+ "version": "1.4.0",
+ "file": "Laqta-1.4.0.exe",
+ "size": 8444928,
+ "sha256": "4fb646a0b427b4fd97c3438553c515f13ef2a6fc626a99b015e9ddd3a0ffd678",
+ "notes": "اللغة الإنجليزية، وزر تصغير وإغلاق فوق، وترتيب أوضح للإعدادات || English, minimize and close buttons, and a clearer settings menu"
 }
