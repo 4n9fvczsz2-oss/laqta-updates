@@ -1,7 +1,7 @@
 {
- "version": "1.4.0",
- "file": "Laqta-1.4.0.exe",
- "size": 8444928,
- "sha256": "4fb646a0b427b4fd97c3438553c515f13ef2a6fc626a99b015e9ddd3a0ffd678",
- "notes": "اللغة الإنجليزية، وزر تصغير وإغلاق فوق، وترتيب أوضح للإعدادات || English, minimize and close buttons, and a clearer settings menu"
+ "version": "1.5.0",
+ "file": "Laqta-1.5.0.exe",
+ "size": 8486912,
+ "sha256": "9f0895c967578585b8a22c007f5f665be0a0c0cbaa43d06fc4eb45148ba90553",
+ "notes": "صفحة الاشتراك، و10 أيام مجانية ثم كود تفعيل || Subscription page, ten free days and then an activation code"
 }
